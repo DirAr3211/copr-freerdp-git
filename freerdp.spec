@@ -26,10 +26,10 @@
 # Disable support for AAD WebView popup since it uses webkit2gtk-4.0
 #global _with_webview 1
 
-%global tag 3.34.1
-%global commit 2d83e7295878bafb1de9cb5fb3886d3536faf6dd
+%global tag 3.34.2
+%global commit 625cab99013cb764338806a7c565bd86f4133cb5
 %global shortcommit %(echo %{commit} | cut -c1-7)
-%global git_date 20261206T130816Z
+%global git_date 20261207T141741Z
 
 Name:           freerdp
 Epoch:          2
