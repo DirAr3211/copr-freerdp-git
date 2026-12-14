@@ -27,9 +27,9 @@
 #global _with_webview 1
 
 %global tag 3.34.2
-%global commit 4d1cf92b5f6cfbdf81780d59671cd9b24185bee6
+%global commit ccff0c68e122ec5372f242614ca846749055e5e4
 %global shortcommit %(echo %{commit} | cut -c1-7)
-%global git_date 20261213T100252Z
+%global git_date 20261213T202445Z
 
 Name:           freerdp
 Epoch:          2
